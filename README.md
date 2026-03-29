@@ -1,59 +1,37 @@
-# Project name：3cm 短網址轉換器
+# Auto Research Study
 
-- 此專案創造隨機的短網址，轉換到想要去的網頁中
+系統性商業模式研究專案，以自動化研究方法深入分析科技平台的商業策略、用戶體驗與成功因素。
 
-# Features：功能列表
+## 研究主題
 
-- 產生短網址
+本次研究聚焦於兩個代表性平台：
 
-- 點擊短網址．可以轉換到對應的網站
+| 平台 | 類型 | 成立年份 | 估值 |
+|------|------|----------|------|
+| [小紅書 (Xiaohongshu)](research/xiaohongshu.md) | 社交電商 | 2013 | $20B+ |
+| [Canva](research/canva.md) | SaaS 設計工具 | 2013 | $26B+ |
 
-# Environment Setup：環境安裝
-
-[Node.js](https://nodejs.org/en/)
-[Express](https://expressjs.com/)
-[Mongodb](https://www.mongodb.com/)
-[Heroku](https://dashboard.heroku.com/)
-
-# Installing Procedure：專案安裝
-
-1.開啟終端機，新建資料夾後，並 cd 到預計要儲存的專案位置，執行：
+## 研究架構
 
 ```
-mkdir url_shortener //建立專案資料夾
+research/
+├── xiaohongshu.md   # 小紅書完整研究報告
+├── canva.md         # Canva 完整研究報告
+└── summary.md       # 比較總結與洞察
 ```
 
-```
-cd url_shortener //切換到專案資料夾
-```
+## 研究方法
 
-```
-git clone https://github.com/DennisWei9898/url_shortener
-```
+參考 [karpathy/autoresearch](https://github.com/karpathy/autoresearch) 的自動化研究精神，透過系統性資料蒐集、多來源交叉驗證、結構化分析框架，對兩個平台進行全面研究。
 
-2.安裝套件和種子資料：
+## 研究維度
 
-```
-npm install //安裝 npm 套件
-```
+- **商業模式**：收入來源、變現策略、飛輪效應
+- **用戶體驗流程**：Onboarding → 發現 → 轉換 → 留存
+- **早期切入點**：創業背景、市場空缺、MVP 策略
+- **競爭分析**：同期競爭者、差異化策略、護城河
+- **成功因素**：核心驅動力、網絡效應、增長飛輪
 
-```
-npm run seed //安裝種子資料
-```
+---
 
-3.啟動伺服器，執行 app.js 檔案
-
-```
-npm run dev //成功啟動後，終端機會顯示：This server is running on http://localhost:3000
-            //mongodb connected!
-```
-
-4.打開網址，體驗短網址服務
-
-> 進入本地網址來體驗短網址服務： [http://localhost:3000/](https://)
-> 或是可以到自行部署的 heroku 網站上體驗服務，但部署上去後，請記得將.env 中的 heroku 網站，轉換成新的 heroku 連結
-
-# 作業過程
-
-- 這次使用 clipboard 和 dotenv 的套件，來達到一鍵複製，以及透過增加額外的環境變數，來達到短網址轉換的效果
-- 每次部署 heroku 時，發現常常伺服器連線錯誤的原因，是因為 mongodb 連線問題，這次在 mongodb atlas 的 project 用全英文命名後，就可以解決這個 bug;似乎盡量少用特殊符號，用英文或數字來表示比較不容易出錯
+> 所有資料均來自公開可信來源，並於報告中標注出處。
